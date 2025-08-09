@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.env
+.env*
+.venv/
+venv/
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test, logs, and output
+*.log
+*.coverage
+htmlcov/
+*.sqlite3
+
+# Docker
+*.pid
+
+# Blender App
+app/__pycache__/
+app/api/__pycache__/
+app/api/v1/__pycache__/
+app/config/__pycache__/
+app/core/__pycache__/
+app/models/__pycache__/
+app/tests/__pycache__/
+
+# Misc
+*.bak
+*.swp
+*.tmp
+
+# Exclude generated files
+/home/ubuntu/
